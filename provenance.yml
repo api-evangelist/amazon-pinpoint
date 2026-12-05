@@ -3334,16 +3334,58 @@ artifacts:
   overlays/amazon-pinpoint-apps-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/amazon-pinpoint-campaigns-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-channels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-email-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-endpoints-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-eventstream-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-execution-metrics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-inapp-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-jobs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-journeys-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-kpis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-operations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/amazon-pinpoint-phone-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/amazon-pinpoint-phone-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/amazon-pinpoint-push-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/amazon-pinpoint-recommenders-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/amazon-pinpoint-recommenders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-segments-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-sms-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/amazon-pinpoint-tags-api-overlay.yaml:
@@ -3356,6 +3398,12 @@ artifacts:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/amazon-pinpoint-templates-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-versions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/amazon-pinpoint-voice-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   packages/amazon-pinpoint-packages.yml:
